@@ -6,5 +6,4 @@ Welcome to the WSEP wiki!
 
 
 [Class Diagram Ext](https://drive.google.com/a/post.bgu.ac.il/file/d/0By4x1nh9v-CTcVZYQ2I2YThtMEE/view?usp=sharing)
-
 [:  picture](https://www.dropbox.com/s/dkyanyalrecv6v2/ClassDiagramExt.jpg?dl=0)
